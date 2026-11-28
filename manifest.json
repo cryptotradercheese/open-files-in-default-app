@@ -1,0 +1,9 @@
+{
+  "id": "open-files-in-default-app",
+  "name": "Open Files in Default App",
+  "version": "0.1.0",
+  "minAppVersion": "1.9.0",
+  "description": "Choose which internal file links open in the system default application, including links in Bases.",
+  "author": "Local plugin",
+  "isDesktopOnly": true
+}

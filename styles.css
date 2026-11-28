@@ -1,0 +1,27 @@
+.olda-group {
+    margin-top: 16px;
+    padding: 0 12px 8px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: var(--radius-m);
+}
+.olda-extensions {
+    padding-left: 16px;
+}
+.olda-drag-handle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    margin-right: 6px;
+    padding: 2px;
+    height: auto;
+    background: transparent;
+    box-shadow: none;
+    color: var(--text-muted);
+    cursor: grab;
+}
+.olda-drag-handle:active { cursor: grabbing; }
+.olda-drag-handle svg { width: 16px; height: 16px; }
+.olda-dragging { opacity: 0.55; }
+.olda-drop-before { box-shadow: 0 -2px 0 var(--interactive-accent); }
+.olda-drop-after { box-shadow: 0 2px 0 var(--interactive-accent); }
